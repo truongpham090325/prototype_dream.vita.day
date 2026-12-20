@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Vita Dream — Trợ lý sáng tạo AI cho đội ngũ Marketing &amp; Sales
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- ===================================================================
+       Floating Glass Pill Navbar (with Multilingual Flag Dropdown)
+       =================================================================== -->
+    <header class="site-header">
+      <div class="nav-glass">
+        <div class="nav-left">
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            data-i18n-aria="nav.openMenu"
+            aria-label="Open menu"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+          </button>
+
+          <a href="#top" class="brand-logo" aria-label="Vita Dream">
+            <img src="assets/vita-dream-logo.svg" alt="Vita Dream" />
+          </a>
+        </div>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#events" data-i18n="nav.events">Sự kiện</a>
+          <a href="#customers" data-i18n="nav.academy">Học viện</a>
+          <a href="#library" data-i18n="nav.blog">Blog</a>
+          <a href="#why" data-i18n="nav.docs">Tài liệu</a>
+          <a href="#testimonials" data-i18n="nav.about">Giới thiệu</a>
+          <a href="#faq" data-i18n="nav.pricing">Bảng giá</a>
+        </nav>
+
+        <div class="nav-right">
+          <!-- Multilingual Dropdown Switcher -->
+          <div id="lang-switcher" class="lang-switcher">
+            <button
+              id="lang-trigger"
+              type="button"
+              class="lang-trigger"
+              aria-haspopup="menu"
+              aria-expanded="false"
+              aria-controls="lang-dropdown"
+              data-i18n-aria="nav.selectLang"
+            >
+              <span id="lang-trigger-flag" class="lang-trigger-flag"></span>
+              <span id="lang-trigger-label">Tiếng Việt</span>
+              <svg
+                class="lang-chevron"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="6 8 10 12 14 8" />
+              </svg>
+            </button>
+
+            <div id="lang-dropdown" class="lang-dropdown" role="menu">
+              <div class="lang-dropdown-header">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path
+                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                  />
+                </svg>
+                <span data-i18n="nav.langHeader">Ngôn ngữ hiển thị</span>
+              </div>
+              <div id="lang-dropdown-list" class="lang-dropdown-list"></div>
+              <div class="lang-dropdown-footer">
+                <button
+                  id="open-engine-status"
+                  type="button"
+                  class="lang-engine-link"
+                >
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span data-i18n="nav.langEngineDemo"
+                    >Chế độ: Dữ liệu dịch mẫu (sẵn sàng Google Translate
+                    API)</span
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <a href="#get-started" class="nav-cta" data-i18n="nav.cta"
+            >Bắt đầu miễn phí</a
+          >
+        </div>
+      </div>
+
+      <!-- Mobile Slide-Down Drawer -->
+      <nav
+        id="mobile-drawer"
+        class="mobile-drawer"
+        aria-label="Mobile navigation"
+      >
+        <a href="#events" data-i18n="nav.events">Sự kiện</a>
+        <a href="#customers" data-i18n="nav.academy">Học viện</a>
+        <a href="#library" data-i18n="nav.blog">Blog</a>
+        <a href="#why" data-i18n="nav.docs">Tài liệu</a>
+        <a href="#testimonials" data-i18n="nav.about">Giới thiệu</a>
+        <a href="#faq" data-i18n="nav.pricing">Bảng giá</a>
+        <a href="#get-started" class="mobile-cta" data-i18n="nav.cta"
+          >Bắt đầu miễn phí</a
+        >
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- ===================================================================
+         Hero Section
+         =================================================================== -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-inner">
+            <h1 class="hero-title">
+              <span data-i18n="hero.prefix">Hôm nay Vita Dream nên</span>
+              <span class="hero-verb-wrap">
+                <span id="hero-rotating-verb">thiết kế</span>
+              </span>
+              <span data-i18n="hero.suffix">gì?</span>
+            </h1>
+
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+              Mang theo một bản brief hoặc thiết kế đã duyệt. Vita Dream lên ý
+              tưởng, thực hiện và hoàn thiện trọn vẹn — chuẩn nhận diện thương
+              hiệu.
+            </p>
+
+            <!-- Interactive Prompt Composer -->
+            <div class="composer-card">
+              <form id="hero-prompt-form" class="composer-form">
+                <input
+                  id="hero-prompt-input"
+                  type="text"
+                  class="composer-input"
+                  data-i18n-placeholder="hero.placeholder"
+                  placeholder="Mô tả chiến dịch, nhập @ để gắn logo hoặc ảnh sản phẩm thật..."
+                />
+                <button type="submit" class="composer-submit">
+                  <span data-i18n="hero.submit">Tạo bản brief</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </form>
+
+              <div class="composer-chips">
+                <button
+                  type="button"
+                  class="prompt-chip"
+                  data-prompt-chip
+                  data-i18n="hero.chip1"
+                >
+                  TVC 30 giây
+                </button>
+                <button
+                  type="button"
+                  class="prompt-chip"
+                  data-prompt-chip
+                  data-i18n="hero.chip2"
+                >
+                  Key visual chiến dịch
+                </button>
+                <button
+                  type="button"
+                  class="prompt-chip"
+                  data-prompt-chip
+                  data-i18n="hero.chip3"
+                >
+                  Đủ mọi kích thước cùng lúc
+                </button>
+                <button
+                  type="button"
+                  class="prompt-chip"
+                  data-prompt-chip
+                  data-i18n="hero.chip4"
+                >
+                  Ảnh tĩnh thành video
+                </button>
+              </div>
+            </div>
+
+            <!-- Simulated Live Brief Response -->
+            <div id="hero-demo-output" class="demo-output">
+              <div class="demo-output-header">
+                <span class="demo-output-title">
+                  ✦
+                  <span data-i18n="hero.demoTitle"
+                    >Bản brief đề xuất bởi Vita Dream</span
+                  >
+                </span>
+                <span class="demo-output-status" data-i18n="hero.demoStatus"
+                  >Đã chuẩn hóa thương hiệu · Sẵn sàng duyệt</span
+                >
+              </div>
+              <div id="hero-demo-body"></div>
+            </div>
+
+            <!-- Vingroup Ecosystem Trust Bar -->
+            <div class="trust-bar">
+              <p class="trust-label" data-i18n="hero.trust">
+                Các công ty thành viên Vingroup sáng tạo nội dung cùng Vita
+                Dream mỗi ngày
+              </p>
+              <div class="trust-logos">
+                <span class="brand-pill">Vinhomes</span>
+                <span class="brand-pill">VinFast</span>
+                <span class="brand-pill">Vinpearl</span>
+                <span class="brand-pill">Green SM</span>
+                <span class="brand-pill">Vincom</span>
+                <span class="brand-pill">Vinschool</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Toast Notification on Language Switch -->
+    <div id="i18n-toast" class="i18n-toast" role="status" aria-live="polite">
+      <span class="toast-flag"></span>
+      <span class="toast-text"></span>
+    </div>
+
+    <!-- Behind the Scenes Modal -->
+    <div
+      id="bts-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="bts-campaign-title"
+    >
+      <div class="modal-card">
+        <div class="modal-head">
+          <div>
+            <span
+              class="eyebrow"
+              style="margin-bottom: 4px"
+              data-i18n="modal.btsTitle"
+              >Hậu trường chiến dịch</span
+            >
+            <h3 id="bts-campaign-title">Vinhomes Global Gate Hạ Long</h3>
+          </div>
+          <button
+            type="button"
+            class="modal-close"
+            data-close-modal
+            data-i18n="modal.close"
+          >
+            Đóng
+          </button>
+        </div>
+        <p
+          style="
+            margin: 0 0 14px;
+            color: var(--pam-ink-soft);
+            font-size: 14.5px;
+          "
+          data-i18n="modal.btsDesc"
+        ></p>
+        <ul class="demo-steps">
+          <li data-i18n="modal.btsStep1"></li>
+          <li data-i18n="modal.btsStep2"></li>
+          <li data-i18n="modal.btsStep3"></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Translation Engine Status Modal -->
+    <div
+      id="engine-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="engine-modal-title"
+    >
+      <div class="modal-card">
+        <div class="modal-head">
+          <h3 id="engine-modal-title" data-i18n="engine.title">
+            Cấu hình bộ máy đa ngôn ngữ
+          </h3>
+          <button
+            type="button"
+            class="modal-close"
+            data-close-modal
+            data-i18n="modal.close"
+          >
+            Đóng
+          </button>
+        </div>
+        <div class="engine-kv">
+          <div>
+            <strong data-i18n="engine.providerLabel"
+              >Nguồn dịch hiện tại:</strong
+            >
+            <span id="engine-provider-value">Local Dictionary (Demo Mode)</span>
+          </div>
+          <div>
+            <strong data-i18n="engine.storageLabel"
+              >Lưu trữ localStorage:</strong
+            >
+            <code id="engine-storage-value">vitadream_lang = "vi"</code>
+          </div>
+        </div>
+        <p
+          style="
+            margin: 0;
+            color: var(--pam-ink-soft);
+            font-size: 13.5px;
+            line-height: 1.6;
+          "
+          data-i18n="engine.apiNote"
+        ></p>
+      </div>
+    </div>
+
+    <!-- Modular Classic Scripts (works seamlessly on both http://localhost and file://) -->
+    <script defer src="js/config.js"></script>
+    <script defer src="js/translations.js"></script>
+    <script defer src="js/translator.js"></script>
+    <script defer src="js/i18n.js"></script>
+    <script defer src="js/app.js"></script>
+  </body>
+</html>
